@@ -9,7 +9,7 @@ public:
             result = max(result, area);
 
             if (height[left] < height[right]){
-                left ++;
+                left++;
             }
             else{
                 right--;
